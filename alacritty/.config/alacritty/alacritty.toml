@@ -1,0 +1,12 @@
+[env]
+# Dealing with input method
+GTK_IM_MODULE = "none"
+QT_IM_MODULE = "none"
+XMODIFIERS = ""
+
+# Terminal type
+TERM = "xterm-256color"
+
+[font]
+normal = { family = "Terminess Nerd Font", style = "Regular" }
+size = 10.0
