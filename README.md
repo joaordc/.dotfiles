@@ -9,7 +9,7 @@ This repository centralizes my development environment settings. It utilizes GNU
 ### Stack
 * Tiling Window Manager: i3wm
 * Terminal: Alacritty
-* Editor: Neovim with LazyVim 
+* Editor: Neovim with lazy.nvim as a plugin manager
 * Shell: Bash with Starship prompt
 * Symlink Management: GNU Stow 
 
