@@ -16,6 +16,15 @@ return {
           position = "left",
         })
       end, { desc = "Toggle Neo-tree" })
-    end
+      require("neo-tree").setup({
+        filesystem = {
+          filtered_items = {
+            visible = true, -- This makes hidden items visible but dimmed
+            hide_dotfiles = false,
+            hide_gitignored = false,
+          }
+        }
+      })
+      end
   }
 }

@@ -4,3 +4,5 @@
 [safe]
 	directory = /home/joaordc/.dotfiles
 	directory = /home/joaordc/.dotfiles
+[pull]
+	rebase = false
