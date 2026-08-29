@@ -28,6 +28,8 @@ shopt -s checkwinsize
 bind -r '\C-j'
 bind -r '\C-l'
 
+set -o vi
+
 # store tmux files on home directory
 export TMUX_TMPDIR=$HOME/.tmux/tmp
 
