@@ -52,7 +52,7 @@ disk "/" {
 # }
 
 memory {
-        format = "%used of %available"
+        format = "%used of %total"
         threshold_degraded = "1G"
         format_degraded = "MEMORY < %available"
 }
