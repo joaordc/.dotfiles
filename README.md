@@ -21,6 +21,10 @@ Ensure GNU Stow is installed on your system:
 - Arch Linux: sudo pacman -S stow
 - Fedora: sudo dnf install stow
 
+For the Tmux configuration to work, also ensure the [Tmux Plugin Manager (TPM)](https://github.com/tmux-plugins/tpm) is installed.
+
+You should have some (Nerd Font)[https://www.nerdfonts.com/font-downloads] installed as well. In this config, I'm using the MesloLGM Nerd Font, as configured in [alacritty.toml](/alacritty/.config/alacritty/alacritty.toml)
+
 ### 2. Installation
 Clone this repository to your home directory:
 ```bash
@@ -33,7 +37,7 @@ cd ~/.dotfiles
 
 To deploy a specific configuration package, run the stow command from the dotfiles directory:
 ```bash
-# Apply Neovim configuration
+# Apply only Neovim configuration
 stow nvim
 
 # Apply Shell and Git configurations
@@ -45,6 +49,8 @@ Or you can apply all available packages at once:
 ```
 stow */
 ```
+
+Optionally, start a Neovim session and run `:checkhealth` to ensure all Neovim plugins are working properly.
 
 ### 4. Maintenance
 
